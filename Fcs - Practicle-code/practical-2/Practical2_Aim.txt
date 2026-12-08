@@ -1,0 +1,10 @@
+Experiment 2
+
+Aim: Basic Commands of Linux OS: Navigation (ls, cd), File manipulation
+(cp, mv, rm), and Viewing (cat, less), where is, what is and their
+options.
+
+Objective: To build fundamental command-line interface (CLI) fluency in
+a Linux environment, enabling students to navigate the filesystem
+hierarchy, perform file management operations safely, inspect textual
+data, and retrieve command locations and manual documentation.

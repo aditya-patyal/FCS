@@ -1,0 +1,10 @@
+Experiment 9
+
+Aim: To create and manage a GitHub repository and synchronize local and
+remote repositories using basic Git commands.
+
+Objective: To equip students with core competencies in remote version
+control management using Git and GitHub. This module establishes
+practical fluency in linking local repositories to remote cloud hosts,
+publishing code snapshots, cloning existing repositories, and
+synchronizing changes across distributed development environments.

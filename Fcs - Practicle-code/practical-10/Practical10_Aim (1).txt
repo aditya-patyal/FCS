@@ -1,0 +1,8 @@
+Experiment 10
+
+Aim: To understand the basic concepts of cloud computing service
+models—IaaS, PaaS, and SaaS—and perform a simple cloud-based practical
+activity.
+
+Objective: To understand the concepts and demonstrate the commands or
+operations specified in the practical syllabus.

@@ -1,0 +1,7 @@
+Experiment 11
+
+Aim: To create and configure a cloud-based virtual machine and perform
+basic Linux operations on the virtual machine.
+
+Objective: To understand the concepts and demonstrate the commands or
+operations specified in the practical syllabus.

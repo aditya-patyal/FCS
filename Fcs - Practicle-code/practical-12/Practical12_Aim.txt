@@ -1,0 +1,7 @@
+Experiment 12
+
+Aim:
+To understand virtualization by creating and using a virtual machine in a virtualization environment.
+
+Objective:
+To understand the concepts and demonstrate the commands or operations specified in the practical syllabus.

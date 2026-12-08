@@ -1,0 +1,11 @@
+Experiment 5
+
+Aim: Write programs to create and manage processes using system calls
+such as fork(), exec(), and wait(). Study parent–child relationships and
+process lifecycle behaviour in Linux.
+
+Objective: To provide students with hands-on experience in POSIX process
+management within a Linux environment using core system calls—fork(),
+exec(), and wait(). This module covers process creation, memory space
+duplication, executable image replacement, parent-child synchronization,
+and lifecycle states.

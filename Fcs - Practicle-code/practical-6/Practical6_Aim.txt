@@ -1,0 +1,12 @@
+Experiment 6
+
+Aim: Implement Linux memory management commands: Overview, free, vmstat,
+Memory Allocation System Calls (malloc, sbrk). Analyse how memory is
+allocated and utilized by running processes.
+
+Objective: To provide students with an in-depth understanding of Linux
+virtual memory management architecture, system-wide memory telemetry
+commands (free, vmstat), user-space memory management (malloc), and
+low-level kernel system calls (brk, sbrk, mmap). Students will learn how
+Linux allocates, tracks, and isolates virtual address spaces across
+executing processes.

@@ -1,0 +1,9 @@
+Experiment 3
+
+Aim: Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and
+their options
+
+Objective: To equip students with core competencies in navigating and
+managing the Linux filesystem hierarchy using directory-specific
+utilities, enabling efficient structure creation, absolute and relative
+traversal, symbolic link path handling, and safe directory cleanup.

@@ -1,0 +1,7 @@
+Experiment 13
+
+Aim:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat, and free.
+
+Objective:
+To understand the concepts and demonstrate the commands or operations specified in the practical syllabus.

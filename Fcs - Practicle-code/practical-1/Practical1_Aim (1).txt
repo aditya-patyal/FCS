@@ -1,0 +1,10 @@
+Practical 1 Title of Program: Basic Linux Commands
+
+Aim: To study basic Linux commands, install and use GCC to compile and
+execute a C program, and examine file timestamps.
+
+Objective: To understand the installation and verification of the GCC
+compiler; practice basic Linux commands for directory navigation, file
+creation, editing, copying, moving, and deletion; compile and execute a
+basic C program; and understand how to view and modify file access and
+modification timestamps.

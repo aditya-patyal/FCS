@@ -1,0 +1,10 @@
+Experiment 4
+
+Aim: Execute the basic and user status commands like: su, sudo, man,
+help, history, who, whoami, id, uname, uptime, free, tty, cal, date,
+hostname, reboot, clear and their options
+
+Objective: To introduce students to Linux system administration, user
+session management, privilege escalation, system health monitoring, and
+terminal control commands, developing fundamental skills for auditing
+user activity and inspecting system resources.
